@@ -67,45 +67,36 @@
             ]
         },
         {
-            "name": "exiv2",
-            "buildsystem": "cmake-ninja",
+            "name": "gexiv2",
+            "buildsystem": "meson",
             "config-opts": [
-                "-DCMAKE_BUILD_TYPE=RelWithDebInfo",
-                "-DEXIV2_BUILD_EXIV2_COMMAND=OFF",
-                "-DEXIV2_ENABLE_BMFF=ON",
-                "-DEXIV2_BUILD_SAMPLES=OFF"
-            ],
-            "cleanup": [
-                "/lib/exiv2"
+                "-Dpython3=false",
+                "-Dtools=false"
             ],
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/Exiv2/exiv2/releases/download/v0.27.7/exiv2-0.27.7-Source.tar.gz",
-                    "sha256": "70629dc27e3d4dd5c3fa91afbea93166d338b1de284e6a4c44bbf9dcfe7bbc6d"
+                    "url": "https://download.gnome.org/sources/gexiv2/0.14/gexiv2-0.14.7.tar.xz",
+                    "sha256": "373b67b24f1a7b5c0606aaf0ea00b352f9511751e21deba0bac650bd5159c93d"
                 }
-            ]
-        },
-        {
-            "name": "gexiv2",
-            "config-opts": [
-                "--without-python2-girdir",
-                "--without-python3-girdir"
             ],
-            "build-options": {
-                "env": {
-                    "PKG_CONFIG_GOBJECT_INTROSPECTION_1_0_GIRDIR": "/app/share/gir-1.0",
-                    "PKG_CONFIG_GOBJECT_INTROSPECTION_1_0_TYPELIBDIR": "/app/lib/girepository-1.0"
-                }
-            },
-            "cleanup": [
-                "/share/vala"
-            ],
-            "sources": [
+            "modules": [
                 {
-                    "type": "git",
-                    "url": "https://gitlab.gnome.org/GNOME/gexiv2.git/",
-                    "commit": "e3046adf3029db6dd6f3dc7edab30b18ff7d7014"
+                    "name": "exiv2",
+                    "buildsystem": "cmake-ninja",
+                    "builddir": true,
+                    "config-opts": [
+                        "-DEXIV2_BUILD_EXIV2_COMMAND=OFF",
+                        "-DEXIV2_ENABLE_INIH=OFF",
+                        "-DEXIV2_ENABLE_VIDEO=OFF"
+                    ],
+                    "sources": [
+                        {
+                            "type": "archive",
+                            "url": "https://github.com/Exiv2/exiv2/archive/refs/tags/v0.28.9.tar.gz",
+                            "sha256": "700b76b97695b2fab4ef8c79619c68ae57d09e0c130724791cafbd39e0eb4aef"
+                        }
+                    ]
                 }
             ]
         },
