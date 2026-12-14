@@ -59,7 +59,7 @@ index b2f1890..f4e724c 100644
    <screenshots>
 -    <screenshot type="default">https://entangle-photo.org/appdata/en_US/screenshots/camera-manager.png</screenshot>
 +    <screenshot type="default">
-+      <image>https://entangle-photo.org/appdata/en_US/screenshots/camera-manager.png</image>
++      <image>https://imgproxy.flathub.org/insecure/dpr:1/f:avif/rs:fit:1024:663/aHR0cHM6Ly9kbC5mbGF0aHViLm9yZy9tZWRpYS9vcmcvZW50YW5nbGVfcGhvdG8vTWFuYWdlci8xYzFhMzZkNDU0YmIyMzA1ODJmMjg3ZDYxZmQ0MzliNy9zY3JlZW5zaG90cy9pbWFnZS0xX29yaWcucG5n</image>
 +    </screenshot>
    </screenshots>
    <url type="homepage">https://entangle-photo.org/</url>
